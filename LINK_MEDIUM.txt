@@ -1,0 +1,1 @@
+https://medium.com/@carlossaqui1197/reflexión-sobre-el-uso-de-docker-kafka-y-spark-en-el-procesamiento-de-datos-en-tiempo-real-b7270089b81c
